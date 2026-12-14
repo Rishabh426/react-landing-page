@@ -47,7 +47,7 @@ function App() {
             </a>
 
             <a
-              href="YOUR_LEETCODE_URL"
+              href="https://leetcode.com/u/Rishabh__1234"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 border border-slate-700 hover:border-slate-400 px-6 py-3 rounded-lg transition"
